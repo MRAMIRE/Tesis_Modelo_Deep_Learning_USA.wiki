@@ -3,7 +3,7 @@ Las nubes poco profundas presentan un papel importante en el balance de radiaci�
 
 El objetivo es eliminar la intervención humana para la clasificación de estas nubes, utilizando como punto de partida una base de más de 10,000 imágenes satelitales capturadas por la NASA, con más de 50,000 grupos de nubes clasificadas. Se requiere identificar los patrones presentes en dichas imágenes, y clasificarlas dentro de las cuatro organizaciones establecidas: azúcar, flor, pescado, y grava.
 
-![](https://images.app.goo.gl/avYfM3guUFBLt8tR7)
+/Users/mcamilaramirez/Downloads/understanding_cloud_organization/train_images/0e86f87.jpg
 
 **¿Que beneficios tiene?**
 La clasificación adecuada de los patrones encontrados en las imágenes, permite una mejora, en términos de Input, para los algoritmos de predicción para el clima, entendiéndose este trabajo como un proceso intermedio dentro del desarrollo de estos modelos meteorológicos.
